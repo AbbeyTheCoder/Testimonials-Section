@@ -187,6 +187,9 @@ section#patrick p.before-school {
   color: hsl(0, 0%, 81%);
   font-size: clamp(14px, 16px, 1rem);
 }
+section#patrick img {
+  border: solid thick hsl(263, 55%, 52%);
+}
 section#kira {
   border-radius: 10px;
   background-color: hsl(0, 0%, 100%);

@@ -103,6 +103,9 @@ section {
   }
   &#patrick {
     @include cards($Dark-blue, $Grey-100, $Grey-200, $White, $Grey-200);
+    & img {
+      border: solid thick $Purple-500;
+    }
   }
   &#kira {
     @include cards($White, $Dark-blue, $Grey-400, $Black, $Grey-400);
